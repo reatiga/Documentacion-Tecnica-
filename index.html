@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav id="navbar">
+        <header>Documetacion Tecnica</header>
+        <a href="#Introduccion" class="nav-link">Introduccion</a>
+        <a href="#Lo_que_deberias_saber" class="nav-link">Lo que deberias saber </a>
+        <a href="#JavaScript_y_Java" class="nav-link">JavaScript y Java</a>
+        <a href="#Hola_mundo" class="nav-link">Hola mundo</a>
+        <a href="#Variables" class="nav-link">Variables</a>
+    </nav>
+
+    <main id="main-doc">
+        <section class="main-section" id="Introduccion">
+            <header>
+                Introduccion
+            </header>
+            <p>JavaScript es un lenguaje de scripting multiplataforma y orientado a objetos. Es un lenguaje compacto y ligero. Dentro de un entorno host (por ejemplo, un navegador web) JavaScript puede conectarse a los objetos de su entorno para proporcionar control programático sobre ellos.</p>
+            <p>JavaScript contiene una biblioteca estándar de objetos, como Array, Date y Math, y un conjunto básico de elementos del lenguaje, como operadores, estructuras de control y sentencias. El núcleo de JavaScript puede extenderse para diversos propósitos complementándolo con objetos adicionales; por ejemplo: </p>
+            <ul>
+                <li>JavaScript del lado del cliente extiende el lenguaje principal al proporcionar objetos para controlar un navegador y su Modelo de Objetos de Documento (DOM). Por ejemplo, las extensiones del lado del cliente permiten que una aplicación coloque elementos en un formulario HTML y responda a eventos del usuario, como clics del ratón, entradas de formulario y navegación de páginas. </li>
+                <li>JavaScript del lado del servidor extiende el lenguaje principal al proporcionar objetos relevantes para la ejecución de JavaScript en un servidor. Por ejemplo, las extensiones del lado del servidor permiten que una aplicación se comunique con una base de datos, proporcione continuidad de información entre invocaciones de la aplicación o realice manipulaciones de archivos en un servidor. </li>
+            </ul>
+            <code>console.log('Hola, mundo');</code>
+        </section>
+
+        <section class="main-section" id="Lo_que_deberias_saber">
+            <header>
+                Lo que deberias saber
+            </header>
+                <p>Esta guía asume que usted tiene los siguientes conocimientos básicos:</p>
+                <ul>
+                    <li>
+                        Una comprensión general de Internet y la World Wide Web (WWW).
+                    </li>
+                    <li>
+                        Buen conocimiento práctico del lenguaje de marcado de hipertexto (HTML).
+                    </li>
+                    <li>
+                        Se requiere algo de experiencia en programación. Si eres nuevo en programación, prueba alguno de los tutoriales sobre JavaScript que se encuentran en la página principal.
+                    </li>
+                </ul>
+                <code>cdocument.getElementById('elemento');</code>
+        </section>
+
+        <section class="main-section" id="JavaScript_y_Java">
+            <header>
+                JavaScript y Java
+            </header>
+                <p>JavaScript y Java son similares en algunos aspectos, pero fundamentalmente diferentes en otros. El lenguaje JavaScript se asemeja a Java, pero carece de su tipado estático y su robusta comprobación de tipos. JavaScript sigue la mayor parte de la sintaxis de expresiones, convenciones de nomenclatura y construcciones básicas de flujo de control de Java, razón por la cual se cambió su nombre de LiveScript a JavaScript. </p>
+                <p>A diferencia del sistema de clases en tiempo de compilación de Java, construido mediante declaraciones, JavaScript admite un sistema de ejecución basado en un número reducido de tipos de datos que representan valores numéricos, booleanos y de cadena. JavaScript utiliza un modelo de objetos basado en prototipos, en lugar del modelo de objetos basado en clases, más común. El modelo basado en prototipos proporciona herencia dinámica; es decir, lo que se hereda puede variar para cada objeto. JavaScript también admite funciones sin requisitos declarativos especiales. Las funciones pueden ser propiedades de objetos y ejecutarse como métodos de tipado flexible. </p>
+                <p>JavaScript es un lenguaje de formato muy libre en comparación con Java. No es necesario declarar todas las variables, clases y métodos. No es necesario preocuparse por si los métodos son públicos, privados o protegidos, ni implementar interfaces. Las variables, los parámetros y los tipos de retorno de las funciones no están tipificados explícitamente.</p>
+                <code>const saludo = "Hola";</code>
+            </section>
+
+        <section class="main-section" id="Hola_mundo">
+            <header>
+                Hola Mundo
+            </header>
+            <p> Para comenzar a escribir JavaScript, abra el Bloc de notas y escriba su primer código JavaScript "Hola mundo": </p>
+            <code>
+                "function greetMe(yourName) { alert("Hello " + yourName); }
+                greetMe(    "World");"
+            </code>
+            <p>seleccione el código en el bloc de notas y presione Ctrl+R para verlo desarrollarse en su navegador. </p>
+        </section>
+        <section class="main-section" id="Variables">
+            <header>
+                Variables
+            </header>
+            <p> Las variables se utilizan como nombres simbólicos para los valores de la aplicación. Los nombres de las variables, llamados identificadores, cumplen ciertas reglas. </p>
+            <p> Un identificador de JavaScript debe comenzar con una letra, un guion bajo (_) o un signo de dólar ($); los caracteres posteriores también pueden ser dígitos (0-9). Dado que JavaScript distingue entre mayúsculas y minúsculas, las letras incluyen los caracteres de la "A" a la "Z" (mayúsculas) y de la "a" a la "z" (minúsculas). </p>
+            <p> Puede usar letras ISO 8859-1 o Unicode como å y ü en identificadores. También puede usar secuencias de escape Unicode como caracteres en identificadores. Algunos ejemplos de nombres válidos son Number_hits, temp99 y _name. </p>
+            <code>let edad = 30; </code>
+        </section>
+    </main>
+</body>
+</html>
+
+
+
+
+
+
